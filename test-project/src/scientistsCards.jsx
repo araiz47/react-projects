@@ -1,0 +1,24 @@
+import Avatar from "./Avatars";
+import './index.css'
+
+function Card({children}){
+    return(
+        <div className="card">
+            {children}
+        </div>
+    );
+}
+
+export default function Pfp3(){
+    return(
+       <Card>
+        <Avatar
+            size={100}
+            person={{
+            name: 'Katsuko Saruhashi',
+            imageId: 'YfeOqp2'
+            }}
+        />
+       </Card>
+    );
+}
