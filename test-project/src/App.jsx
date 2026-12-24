@@ -15,6 +15,10 @@ import Pfp3 from './scientistsCards'
 import PackingList from './items'
 import List from './scientistsapp'
 import Tea from './tearecipe'
+import Button from './button'
+import Toolbar from './alertButton'
+import Toolbar2 from './ButtonNew'
+import App2 from './ButtonNew2'
 function App() {
     return(
        <> 
@@ -27,6 +31,10 @@ function App() {
         <Pfp3/>
         <List/>
         <Tea/>
+        <Button/>
+        <Toolbar/>
+        <Toolbar2/>
+        <App2/>
         </>
     );
 
